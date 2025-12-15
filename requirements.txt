@@ -1,0 +1,5 @@
+chromadb
+sentence-transformers
+transformers
+accelerate
+torch
