@@ -3,3 +3,4 @@ sentence-transformers
 transformers
 accelerate
 torch
+openai-whisper
